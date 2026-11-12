@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">Radiation room layout drawing</title>
+  <desc id="desc">A technical room plan with marked walls, dimensions and a door opening.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f8f8f4"/><stop offset="1" stop-color="#e2e8e4"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#1b2529" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="480" height="360" rx="24" fill="#d9e0dc"/>
+  <g filter="url(#shadow)" transform="rotate(-3 240 180)">
+    <rect x="64" y="42" width="350" height="270" rx="10" fill="url(#paper)"/>
+    <path d="M92 80h292v210H92z" fill="#eef1ed" stroke="#424e52" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M235 80v80M235 209v81M92 184h82m128 0h92" fill="none" stroke="#8f9998" stroke-width="5"/>
+    <path d="M235 160a42 42 0 0 1 42 42m-42-42v42h42" fill="none" stroke="#b48f22" stroke-width="3"/>
+    <path d="M112 98h102M252 98h111M112 270h98M274 270h89" stroke="#d7bb56" stroke-width="5"/>
+    <path d="M92 65v-12m292 12v-12M92 59h292" fill="none" stroke="#606b6e" stroke-width="2"/>
+    <path d="M76 80H62m14 210H62M69 80v210" fill="none" stroke="#606b6e" stroke-width="2"/>
+    <text x="228" y="50" text-anchor="middle" fill="#4a5558" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ROOM LAYOUT</text>
+    <text x="80" y="187" transform="rotate(-90 80 187)" text-anchor="middle" fill="#4a5558" font-family="Arial,sans-serif" font-size="11">WALL DETAIL</text>
+    <circle cx="330" cy="127" r="13" fill="#d9e0dc" stroke="#9c7d22" stroke-width="3"/>
+    <path d="M330 120v14m-7-7h14" stroke="#9c7d22" stroke-width="2"/>
+  </g>
+  <circle cx="392" cy="70" r="23" fill="#e2c34c"/>
+  <path d="M382 70h20m-10-10v20" stroke="#344046" stroke-width="3" stroke-linecap="round"/>
+</svg>

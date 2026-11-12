@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 700" role="img" aria-labelledby="title desc">
+  <title id="title">Lead lined plasterboard panel, shown in a 3D cutaway</title>
+  <desc id="desc">A technical illustration of plasterboard, a lead layer and a metal frame, shown as a realistic product sample.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#f4f3ef"/>
+      <stop offset="1" stop-color="#d9dedb"/>
+    </linearGradient>
+    <linearGradient id="board" x2="0.9" y2="1">
+      <stop stop-color="#fffefa"/>
+      <stop offset=".55" stop-color="#e7e5df"/>
+      <stop offset="1" stop-color="#c9c8c2"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#a7adb0"/>
+      <stop offset="1" stop-color="#656d72"/>
+    </linearGradient>
+    <linearGradient id="lead" x2="1" y2=".4">
+      <stop stop-color="#90999d"/>
+      <stop offset=".3" stop-color="#d9dddc"/>
+      <stop offset=".65" stop-color="#899296"/>
+      <stop offset="1" stop-color="#c8cecd"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="1">
+      <stop stop-color="#6e777c"/>
+      <stop offset=".48" stop-color="#d4d8d6"/>
+      <stop offset="1" stop-color="#657075"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.7" height="1.8">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="13"/>
+      <feOffset dy="18"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 5h24M0 18h24" stroke="#fff" stroke-opacity=".22"/>
+      <path d="M6 0v24" stroke="#b8b8b1" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="700" rx="26" fill="url(#background)"/>
+  <circle cx="665" cy="122" r="205" fill="#fff" opacity=".27"/>
+  <path d="M0 552 840 428v272H0Z" fill="#d0d5d1" opacity=".42"/>
+  <g filter="url(#shadow)" stroke-linejoin="round">
+    <path d="m140 405 384 108 194-112-384-108Z" fill="#414b50"/>
+    <path d="m140 386 384 108 194-112-384-108Z" fill="url(#metal)" stroke="#596267" stroke-width="2"/>
+    <path d="m140 386 384 108v19L140 405Z" fill="#606a6e"/>
+    <path d="m524 494 194-112v19L524 513Z" fill="#495358"/>
+    <path d="m164 343 361 102 168-97-361-102Z" fill="url(#lead)" stroke="#7b8488" stroke-width="2"/>
+    <path d="m164 343 361 102v14L164 357Z" fill="#747e82"/>
+    <path d="m525 445 168-97v14l-168 97Z" fill="#5f696d"/>
+    <path d="m164 323 361 102 168-97-361-102Z" fill="url(#board)" stroke="#b6b5ae" stroke-width="2"/>
+    <path d="m164 323 361 102v20L164 343Z" fill="url(#edge)"/>
+    <path d="m525 425 168-97v20l-168 97Z" fill="#979d9e"/>
+    <path d="m164 323 361 102 168-97-361-102Z" fill="url(#board)" stroke="#dad8d1" stroke-width="2"/>
+    <path d="m164 323 361 102 168-97-361-102Z" fill="url(#paper)"/>
+    <path d="m164 323 361 102v5L164 328Z" fill="#c6c4bd" opacity=".8"/>
+    <path d="m525 425 168-97v5l-168 97Z" fill="#858d8e" opacity=".7"/>
+  </g>
+  <g fill="#f3f2ed" stroke="#687276" stroke-width="3">
+    <circle cx="196" cy="399" r="6"/><circle cx="488" cy="481" r="6"/>
+    <circle cx="682" cy="368" r="6"/>
+  </g>
+  <g fill="none" stroke="#596468" stroke-width="2">
+    <path d="m594 260 93-20"/>
+    <path d="m622 351 72-13"/>
+    <path d="m635 476 74 28"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#344046">
+    <text x="575" y="209" font-size="16" font-weight="700" letter-spacing="2">LEAD LINED PANEL</text>
+    <text x="700" y="244" font-size="13">Plasterboard</text>
+    <text x="700" y="343" font-size="13">Lead sheet</text>
+    <text x="716" y="510" font-size="13">Metal stud frame</text>
+  </g>
+  <path d="M90 581h660" stroke="#fff" stroke-opacity=".65"/>
+  <text x="90" y="616" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#6a7375" letter-spacing="2">CONSTRUCTION DETAIL · ILLUSTRATION</text>
+</svg>
