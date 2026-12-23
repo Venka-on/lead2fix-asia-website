@@ -5,14 +5,47 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Lead Lined Plasterboard Singapore | Lead2Fix.Asia"><meta property="og:description" content="We make radiation shielding construction simple for you. VarioShield and VarioShieldPlus lead lined panels, VarioShieldXL, rolled lead and corner solutions for X-ray, CT, PET/CT, dental and operating rooms in Singapore."><meta property="og:url" content="https://www.lead2fix.asia/"><meta property="og:locale" content="en_SG">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"></head><body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">Lead2Fix.Asia</a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="products.html">Products</a><a href="installation.html">Installation</a><a href="applications.html">Applications</a><a href="faq.html">FAQ</a><a class="btn" href="contact.html">Get a quote</a></nav></div></header>
+<link rel="stylesheet" href="styles.css">
+<style>
+.scene3d{position:relative;min-height:460px;perspective:1200px;display:grid;place-items:center}
+.scene3d::before{content:"";position:absolute;inset:8% 0 0;background:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:44px 44px;transform:rotateX(62deg);transform-origin:bottom;border-radius:18px}
+.panel-stack{position:relative;width:min(340px,78vw);height:400px;transform-style:preserve-3d;animation:panelFloat 9s ease-in-out infinite;transition:transform .35s ease}
+@keyframes panelFloat{0%,100%{transform:rotateX(8deg) rotateY(-24deg) translateY(0)}50%{transform:rotateX(4deg) rotateY(-13deg) translateY(-16px)}}
+.layer{position:absolute;inset:0;border-radius:10px;transform-style:preserve-3d;box-shadow:0 34px 70px #0009}
+.layer.board{background:linear-gradient(135deg,#f4f1e8,#cfc9ba);transform:translateZ(58px);border:1px solid #fff8}
+.layer.lead{background:linear-gradient(135deg,#6b7278,#22262b 55%,#4a5057);transform:translateZ(0);border:1px solid #e2c20066}
+.layer.back{background:linear-gradient(135deg,#e8e3d5,#b9b2a0);transform:translateZ(-58px)}
+.layer .tag{position:absolute;left:18px;bottom:16px;font:700 .82rem Barlow,sans-serif;letter-spacing:.14em;color:#3b4046}
+.layer.lead .tag{color:#e2c200}
+.overlap-tab{position:absolute;left:-8%;right:38%;top:-34px;height:64px;background:linear-gradient(135deg,#f2d13d,#c9a400);border-radius:8px;transform:translateZ(30px) rotateX(18deg);box-shadow:0 18px 34px #0008;display:grid;place-items:center;font:700 .8rem Barlow,sans-serif;letter-spacing:.12em;color:#23272b}
+.screw{position:absolute;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#8a9096 55%,#3b4046);box-shadow:inset 0 0 0 2px #0003}
+.chip3d{position:absolute;z-index:3;background:#17191cd9;color:#fff;border:1px solid #e2c20088;border-radius:999px;padding:9px 15px;font:600 .88rem Barlow,sans-serif;backdrop-filter:blur(6px);box-shadow:0 16px 34px #0007;animation:chipFloat 6s ease-in-out infinite}
+.chip3d b{color:#e2c200}
+.chip-a{top:6%;left:0}.chip-b{top:38%;right:-2%;animation-delay:-2s}.chip-c{bottom:5%;left:4%;animation-delay:-4s}
+@keyframes chipFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(max-width:640px){.scene3d{min-height:380px}.panel-stack{height:330px}.chip-b{right:0}}
+@media(prefers-reduced-motion:reduce){.panel-stack,.chip3d{animation:none}}
+</style></head><body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">Lead2Fix.Asia</a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="products.html">Products</a><a href="installation.html">Installation</a><a href="applications.html">Applications</a><a href="faq.html">FAQ</a><a class="btn" href="contact.html">Get a quote</a></nav></div></header>
 <main>
 <section class="hero product-hero"><div class="wrap product-hero-grid"><div class="product-hero-copy">
 <p class="eyebrow">SMART SOLUTIONS FOR RADIATION SHIELDING</p>
 <h1>We make radiation shielding construction simple for you</h1>
 <p>Tailor made solutions for rooms requiring radiation shielding. Our drywall laminated with sheet lead and other lead products are applied in rooms for X-ray, CT-scan, PET-scan and PET/CT-scan, operating theaters, dentists, customs at airports and industrial use of radiation.</p>
 <div class="hero-actions"><a class="btn" href="products.html">See products</a><a class="btn ghost" href="contact.html">Request a quote</a></div>
-</div><div class="product-hero-art"><img src="images/lead-panel-hero.svg" alt="Technical illustration showing plasterboard, lead sheet and a metal stud frame" width="840" height="700"><img class="hero-clinical-photo" src="images/ct-scanner.jpeg" alt="CT scanner in a clinical imaging room" width="418" height="418" loading="eager"></div></div></section>
+</div><div class="scene3d" id="scene3d" aria-label="3D view of a VarioShieldPlus lead lined panel: plasterboard, lead sheet and smart overlap">
+<div class="panel-stack" id="panelStack">
+<div class="layer back"><span class="tag">PLASTERBOARD</span></div>
+<div class="layer lead"><span class="tag">LEAD SHEET</span></div>
+<div class="layer board"><span class="tag">VARIOSHIELDPLUS</span>
+<span class="screw" style="top:22px;left:22px"></span><span class="screw" style="top:22px;right:22px"></span>
+<span class="screw" style="top:46%;left:22px"></span><span class="screw" style="top:46%;right:22px"></span>
+<span class="screw" style="bottom:52px;left:22px"></span><span class="screw" style="bottom:52px;right:22px"></span></div>
+<div class="overlap-tab">SMART OVERLAP</div>
+</div>
+<span class="chip3d chip-a">Lead <b>1.0&ndash;3.5 mm</b></span>
+<span class="chip3d chip-b">No lead strip on <b>horizontal seams</b></span>
+<span class="chip3d chip-c">Tested by <b>APPLUS/RTD</b></span>
+</div></div></section>
 <section><div class="wrap"><h2>VarioShield and VarioShieldPlus</h2>
 <p class="lede">Lead2Fix produces and supplies protective lead lined plaster panels for areas that require radiation shielding. Thanks to a unique production process, we can supply handy ready-to-use panels in any length. VarioShieldPlus adds a smart overlap, so radiation-proof areas can be built even quicker &mdash; without lead strips on the horizontal seams. With Lead2Fix panels even a single person can build a radiation-proof wall.</p>
 <div class="grid">
@@ -36,4 +69,10 @@
 <p class="note">Our mission is clear: to offer a suitable answer to the market&rsquo;s need for speed, practicality and flexibility in the construction and modification of radiation-proof facilities.</p>
 </div></section>
 <section class="cta-band"><div class="wrap cta-visual-grid"><div><p class="eyebrow">LEAD2FIX.ASIA</p><h2>We make radiation shielding construction simple for you</h2><p>Tell us your wall layout and the lead thickness your radiation physicist has specified, and we will prepare a quote.</p><a class="btn" href="contact.html">Request a quote</a></div><img class="cta-visual" src="images/imaging-room.jpg" alt="Medical imaging room" width="416" height="419" loading="lazy"></div></section>
-</main><footer><div class="wrap"><div><strong>Lead2Fix.Asia Pte Ltd</strong><br>Manufacturer and supplier of lead lined plasterboard panels.<br>217 Ubi Avenue 4, #01-02 Intrepid Warehouse Complex, Singapore 408810<br>Tel: <a href="tel:+6562999291">+65 6299 9291</a></div><div><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="installation.html">Installation</a></li><li><a href="applications.html">Applications</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul><p>&copy; Lead2Fix.Asia Pte Ltd. All rights reserved.</p></div><p class="disclaimer">Disclaimer: Specifications and descriptions of the articles may change without notice. Lead2Fix.Asia Pte Ltd is not responsible for the accuracy, completeness or usefulness of information contained herein and shall not be liable for any damage, loss, injury or inconvenience arising from or in connection with the contents of this publication. All information presented in this publication is only strictly for reference purposes. Lead2Fix.Asia Pte Ltd disclaims all liability for the information presented nor is such information a warranty or representation by it thereof.</p></div></footer></body></html>
+</main><footer><div class="wrap"><div><strong>Lead2Fix.Asia Pte Ltd</strong><br>Manufacturer and supplier of lead lined plasterboard panels.<br>217 Ubi Avenue 4, #01-02 Intrepid Warehouse Complex, Singapore 408810<br>Tel: <a href="tel:+6562999291">+65 6299 9291</a></div><div><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="installation.html">Installation</a></li><li><a href="applications.html">Applications</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul><p>&copy; Lead2Fix.Asia Pte Ltd. All rights reserved.</p></div><p class="disclaimer">Disclaimer: Specifications and descriptions of the articles may change without notice. Lead2Fix.Asia Pte Ltd is not responsible for the accuracy, completeness or usefulness of information contained herein and shall not be liable for any damage, loss, injury or inconvenience arising from or in connection with the contents of this publication. All information presented in this publication is only strictly for reference purposes. Lead2Fix.Asia Pte Ltd disclaims all liability for the information presented nor is such information a warranty or representation by it thereof.</p></div></footer><script>
+(function(){var s=document.getElementById('scene3d'),p=document.getElementById('panelStack');if(!s||!p)return;
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+s.addEventListener('pointermove',function(e){var r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+p.style.animation='none';p.style.transform='rotateX('+(7-y*14)+'deg) rotateY('+(-19+x*22)+'deg) translateY(-8px)';});
+s.addEventListener('pointerleave',function(){p.style.animation='';p.style.transform='';});})();
+</script></body></html>
