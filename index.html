@@ -27,6 +27,31 @@
 .finished-room p{color:#d5d7d9;max-width:58ch;margin:10px 0 0}
 @media(max-width:760px){header.top{position:static}.nav{gap:4px 12px;padding-top:8px;padding-bottom:8px}.nav nav{gap:2px 14px}.hero-banner .btn.ghost{background:#10131599}}
 @media(max-width:640px){.hero-media .caption{font-size:.8rem;left:10px;bottom:10px}}
+
+.clean{padding:64px 0 8px}
+.clean h2{font-size:clamp(1.9rem,3.4vw,2.6rem)}
+.row-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.row-head a{font-weight:600;text-decoration:none;white-space:nowrap}
+.nrow{position:relative}
+.ntrack{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:none}
+.ntrack::-webkit-scrollbar{display:none}
+.ncard{scroll-snap-align:start;flex:0 0 clamp(240px,27vw,320px);border-radius:16px;padding:26px 24px;min-height:210px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;color:#fff;text-decoration:none;background:linear-gradient(150deg,#3a4247,#17191c 75%);border:1px solid #ffffff22;transition:transform .25s}
+.ncard:hover{transform:translateY(-5px)}
+.ncard .big{font:700 2.5rem/1 "Barlow Condensed",sans-serif;color:#e2c200}
+.ncard h3{font-size:1.55rem;color:#fff}
+.ncard p{margin:0;color:#cfd3d6;font-size:.95rem}
+.ncard .go{margin-top:10px;font-weight:600;color:#e2c200}
+.narrow{position:absolute;top:38%;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff33;background:#17191cd9;color:#fff;font-size:1.3rem;cursor:pointer}
+.narrow.prev{left:-14px}.narrow.next{right:-14px}
+@media(max-width:760px){.narrow{display:none}.ncard{flex-basis:78%}.clean{padding-top:44px}}
+.eye-sec{text-align:center;padding:70px 0 30px}
+.eye-wrap{display:inline-block;cursor:pointer}
+.eye{width:min(340px,72vw);aspect-ratio:1.7;border-radius:50%;background:radial-gradient(ellipse at center,#f4f6f7 0 58%,#c9d2d6 78%,#8fa0a8);position:relative;overflow:hidden;box-shadow:0 30px 70px #0006,inset 0 0 0 10px #2a2e33;margin:0 auto}
+.iris{position:absolute;left:50%;top:50%;width:34%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#101315 0 34%,#b8860b 36% 58%,#e2c200 62% 78%,#7a5c00);transform:translate(-50%,-50%);transition:transform .12s ease-out}
+.iris:after{content:"";position:absolute;left:22%;top:16%;width:20%;aspect-ratio:1;border-radius:50%;background:#fff}
+.eye-sec p{color:var(--muted);max-width:52ch;margin:16px auto 0}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
 </style></head><body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">Lead2Fix.Asia</a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="products.html">Products</a><a href="installation.html">Installation</a><a href="applications.html">Applications</a><a href="faq.html">FAQ</a><a class="btn" href="contact.html">Get a quote</a></nav></div></header>
 <main>
 <section class="hero hero-banner"><video id="heroVideo" autoplay muted loop playsinline preload="metadata" aria-label="Animation: lead strip seals metal studs, VarioShieldPlus panels are screwed on with smart overlap joints, revealing a finished X-ray room">
@@ -36,31 +61,27 @@
 <div class="hero-actions"><a class="btn" href="products.html">See products</a><a class="btn ghost" href="contact.html">Request a quote</a></div>
 </div></div></section>
 
-<section><div class="wrap"><h2>VarioShield and VarioShieldPlus</h2>
-<p class="lede">Lead2Fix produces and supplies protective lead lined plaster panels for areas that require radiation shielding. Thanks to a unique production process, we can supply handy ready-to-use panels in any length. VarioShieldPlus adds a smart overlap, so radiation-proof areas can be built even quicker &mdash; without lead strips on the horizontal seams. With Lead2Fix panels even a single person can build a radiation-proof wall.</p>
-<div class="grid">
-<a class="card product-card" href="products.html"><img src="images/lead-panels-stack.jpg" alt="Stack of lead lined plasterboard panels" width="418" height="418" loading="lazy"><div><h3>VarioShield</h3><p>Lead lined panels in all sizes. Any length, lead 1.0&ndash;3.0 mm, standard width 600 mm.</p><span class="text-link">All products</span></div></a>
-<a class="card product-card" href="products.html"><img src="images/shielding-wall-detail.jpg" alt="Lead shielding detail at a wall" width="417" height="414" loading="lazy"><div><h3>VarioShieldPlus</h3><p>Variable panels with overlap in all sizes. Horizontal seams immediately radiation proof, lead 1.0&ndash;3.5 mm.</p><span class="text-link">All products</span></div></a>
-<a class="card product-card" href="products.html"><img src="images/panel-layers.svg" alt="Illustration of lead panel layers" width="240" height="240" loading="lazy"><div><h3>VarioShieldXL</h3><p>Handy lead tile from 8 mm onwards for higher radiation doses, with interlocking V-shaped groove.</p><span class="text-link">All products</span></div></a>
-</div></div></section>
-<section class="alt"><div class="wrap"><h2>Why VarioShield and VarioShieldPlus?</h2>
-<ul class="tick">
-<li>Panels supplied at ready-to-use lengths</li>
-<li>Easy transport, even at cramped building sites</li>
-<li>Reduced risk of damage during transport</li>
-<li>Lower physical load &mdash; reduced risk of muscular strain and back complaints</li>
-<li>Easier to comply with working conditions regulations</li>
-<li>Handling and mounting of panels easy, shorter construction time</li>
-<li>Environment friendlier: less residual waste, less transport movements</li>
-<li>Lead lined panels save space compared to concrete construction</li>
-<li>VarioShieldPlus: horizontal seams radiation proof without extra lead strips</li>
-<li>Tested by APPLUS/RTD</li>
-</ul>
-<p class="note">Our mission is clear: to offer a suitable answer to the market&rsquo;s need for speed, practicality and flexibility in the construction and modification of radiation-proof facilities.</p>
-</div></section>
-<section class="cta-band"><div class="wrap cta-visual-grid"><div><p class="eyebrow">LEAD2FIX.ASIA</p><h2>We make radiation shielding construction simple for you</h2><p>Tell us your wall layout and the lead thickness your radiation physicist has specified, and we will prepare a quote.</p><a class="btn" href="contact.html">Request a quote</a></div><img class="cta-visual" src="images/imaging-room.jpg" alt="Medical imaging room" width="416" height="419" loading="lazy"></div></section>
+<section class="eye-sec"><div class="wrap">
+<a class="eye-wrap" href="products.html" aria-label="See Lead2Fix products"><div class="eye" id="eye"><div class="iris" id="iris"></div></div></a>
+<h2 style="margin-top:26px">Shielding you can see through</h2>
+<p>Lead lined panels and lead glass, made ready to install. Move your cursor — the eye follows. Click it to see the products.</p>
+<div class="chips"><span>Tested by APPLUS/RTD</span><span>Smart overlap seams</span><span>Any length</span><span>Singapore</span></div>
+</div></section><section class="clean"><div class="wrap"><div class="row-head"><h2>Products</h2><a href="products.html">See all &rarr;</a></div>
+<div class="nrow"><button class="narrow prev" aria-label="Scroll left">&#8249;</button><div class="ntrack"><a class="ncard" href="products.html"><span class="big">1.0–3.0</span><h3>VarioShield</h3><p>Lead lined panels, any length, 600 mm wide.</p><span class="go">View &rarr;</span></a><a class="ncard" href="products.html"><span class="big">PLUS</span><h3>VarioShieldPlus</h3><p>Smart overlap. Seams radiation proof, no lead strips.</p><span class="go">View &rarr;</span></a><a class="ncard" href="products.html"><span class="big">8 mm+</span><h3>VarioShieldXL</h3><p>Lead tile for higher doses, interlocking V-groove.</p><span class="go">View &rarr;</span></a><a class="ncard" href="products.html"><span class="big">600</span><h3>Standard Panels</h3><p>0.5–3.0 mm lead, lengths 2000 / 2600 / 3000 mm.</p><span class="go">View &rarr;</span></a><a class="ncard" href="products.html"><span class="big">ROLL</span><h3>Rolled Lead</h3><p>With or without self-adhesive, 50–1000 mm wide.</p><span class="go">View &rarr;</span></a><a class="ncard" href="products.html"><span class="big">100</span><h3>Corner Solution</h3><p>Self-adhesive corner strip, 2 &times; 50 mm.</p><span class="go">View &rarr;</span></a><a class="ncard" href="products.html"><span class="big">FIX</span><h3>Building Installations</h3><p>Lead casing for pipes, wiring and sockets.</p><span class="go">View &rarr;</span></a></div><button class="narrow next" aria-label="Scroll right">&#8250;</button></div></div></section><section class="clean"><div class="wrap"><div class="row-head"><h2>Applications</h2><a href="applications.html">See all &rarr;</a></div>
+<div class="nrow"><button class="narrow prev" aria-label="Scroll left">&#8249;</button><div class="ntrack"><a class="ncard" href="applications.html"><span class="big">X-RAY</span><h3>X-ray Rooms</h3><p>Walls, doors and viewing windows.</p><span class="go">View &rarr;</span></a><a class="ncard" href="applications.html"><span class="big">CT</span><h3>CT Scan</h3><p>High-dose room shielding, built fast.</p><span class="go">View &rarr;</span></a><a class="ncard" href="applications.html"><span class="big">PET/CT</span><h3>PET &amp; PET/CT</h3><p>Heavy shielding with VarioShieldXL.</p><span class="go">View &rarr;</span></a><a class="ncard" href="applications.html"><span class="big">DENTAL</span><h3>Dentists</h3><p>Compact rooms, ready-to-use panels.</p><span class="go">View &rarr;</span></a><a class="ncard" href="applications.html"><span class="big">OT</span><h3>Operating Theatres</h3><p>Clean, quick drywall construction.</p><span class="go">View &rarr;</span></a><a class="ncard" href="applications.html"><span class="big">CUSTOMS</span><h3>Airports &amp; Customs</h3><p>Scanning areas and secure rooms.</p><span class="go">View &rarr;</span></a><a class="ncard" href="applications.html"><span class="big">IND</span><h3>Industrial</h3><p>Radiation use in industry and labs.</p><span class="go">View &rarr;</span></a></div><button class="narrow next" aria-label="Scroll right">&#8250;</button></div></div></section><section class="clean"><div class="wrap"><div class="row-head"><h2>Installation, made simple</h2><a href="installation.html">See all &rarr;</a></div>
+<div class="nrow"><button class="narrow prev" aria-label="Scroll left">&#8249;</button><div class="ntrack"><a class="ncard" href="installation.html"><span class="big">1</span><h3>Seal the studs</h3><p>50 mm rolled lead strip, floor to ceiling.</p><span class="go">View &rarr;</span></a><a class="ncard" href="installation.html"><span class="big">2</span><h3>Screw the panels</h3><p>Special VarioShield screws, flush finish.</p><span class="go">View &rarr;</span></a><a class="ncard" href="installation.html"><span class="big">3</span><h3>Smart overlap</h3><p>Horizontal seams proof without lead strips.</p><span class="go">View &rarr;</span></a><a class="ncard" href="installation.html"><span class="big">4</span><h3>Finished room</h3><p>Ready for equipment, less waste, less load.</p><span class="go">View &rarr;</span></a></div><button class="narrow next" aria-label="Scroll right">&#8250;</button></div></div></section><section class="cta-band"><div class="wrap"><p class="eyebrow">LEAD2FIX.ASIA</p><h2>We make radiation shielding construction simple for you</h2><p>Tell us your wall layout and specified lead thickness. We prepare the quote.</p><div class="hero-actions"><a class="btn" href="contact.html">Request a quote</a></div></div></section>
 </main><footer><div class="wrap"><div><strong>Lead2Fix.Asia Pte Ltd</strong><br>Manufacturer and supplier of lead lined plasterboard panels.<br>217 Ubi Avenue 4, #01-02 Intrepid Warehouse Complex, Singapore 408810<br>Tel: <a href="tel:+6562999291">+65 6299 9291</a></div><div><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="installation.html">Installation</a></li><li><a href="applications.html">Applications</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul><p>&copy; Lead2Fix.Asia Pte Ltd. All rights reserved.</p></div><p class="disclaimer">Disclaimer: Specifications and descriptions of the articles may change without notice. Lead2Fix.Asia Pte Ltd is not responsible for the accuracy, completeness or usefulness of information contained herein and shall not be liable for any damage, loss, injury or inconvenience arising from or in connection with the contents of this publication. All information presented in this publication is only strictly for reference purposes. Lead2Fix.Asia Pte Ltd disclaims all liability for the information presented nor is such information a warranty or representation by it thereof.</p></div></footer><script>
 (function(){var v=document.getElementById('heroVideo'),i=document.getElementById('finishedRoom');
 if(v&&i)v.poster=i.src;
 if(v&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}})();
+</script><script>
+document.querySelectorAll('.nrow').forEach(function(r){var t=r.querySelector('.ntrack');
+r.querySelector('.prev').onclick=function(){t.scrollBy({left:-340,behavior:'smooth'})};
+r.querySelector('.next').onclick=function(){t.scrollBy({left:340,behavior:'smooth'})};});
+(function(){var eye=document.getElementById('eye'),iris=document.getElementById('iris');if(!eye)return;
+function move(x,y){var r=eye.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+var dx=Math.max(-1,Math.min(1,(x-cx)/420)),dy=Math.max(-1,Math.min(1,(y-cy)/320));
+iris.style.transform='translate(calc(-50% + '+(dx*46)+'px),calc(-50% + '+(dy*26)+'px))';}
+window.addEventListener('mousemove',function(e){move(e.clientX,e.clientY)});
+window.addEventListener('touchmove',function(e){move(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});})();
 </script></body></html>
